@@ -72,9 +72,9 @@ through this showcase.
 ## Rights & Attribution
 
 - Original creative work: Gireesh Kumar Reddy, credited.
-- Media rights: full rights to the media used on the site (photographs, footage and artwork) have been acquired by the site owner, Dilux Lane. This is stated in the site's Terms, Privacy and Copyright notes.
+- Media rights: full rights to the media used on the site (photographs, footage and artwork) have been acquired by the site owner, Zyberlane. This is stated in the site's Terms, Privacy and Copyright notes.
 - This is an unofficial, non-commercial concept and is not affiliated with or endorsed by the person it celebrates.
-- Presentation and management: Dilux Lane / Zyberlane.
+- Presentation and management: Zyberlane.
 
 ---
 
