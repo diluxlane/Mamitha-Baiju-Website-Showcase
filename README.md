@@ -2,6 +2,8 @@
 
 # MAMITHA BAIJU
 
+Inspired by Gireesh Kumar Reddy.
+
 ### A story in motion.
 
 A cinematic scroll-driven portfolio experience presented by Zyberlane.
@@ -71,7 +73,6 @@ through this showcase.
 
 ## Rights & Attribution
 
-- Original creative work: Gireesh Kumar Reddy, credited.
 - Media rights: full rights to the media used on the site (photographs, footage and artwork) have been acquired by the site owner, Zyberlane. This is stated in the site's Terms, Privacy and Copyright notes.
 - This is an unofficial, non-commercial concept and is not affiliated with or endorsed by the person it celebrates.
 - Presentation and management: Zyberlane.
